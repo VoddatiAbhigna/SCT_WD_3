@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>QuizCraft Pro</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+
+<div class="container">
+
+<!-- START SCREEN -->
+
+<div id="start-screen" class="card">
+
+<div class="logo-box">
+
+<div class="logo-circle">
+<i class="fa-solid fa-brain"></i>
+</div>
+
+<h1>QuizCraft Pro</h1>
+
+<p>Interactive Quiz Web Application</p>
+
+</div>
+
+<div class="welcome-box">
+
+<h2>Welcome Challenger 🚀</h2>
+
+<p>
+Test your knowledge with exciting quizzes,
+timers, progress bars, score tracking
+and premium UI.
+</p>
+
+</div>
+
+<h3 class="section-title">Choose Category</h3>
+
+<div class="categories">
+
+<button class="category-btn"
+onclick="selectCategory('science',this)">
+<i class="fa-solid fa-flask"></i>
+<span>Science</span>
+</button>
+
+<button class="category-btn"
+onclick="selectCategory('math',this)">
+<i class="fa-solid fa-calculator"></i>
+<span>Math</span>
+</button>
+
+<button class="category-btn"
+onclick="selectCategory('general',this)">
+<i class="fa-solid fa-earth-americas"></i>
+<span>General</span>
+</button>
+
+<button class="category-btn"
+onclick="selectCategory('programming',this)">
+<i class="fa-solid fa-code"></i>
+<span>Programming</span>
+</button>
+
+<button class="category-btn"
+onclick="selectCategory('sports',this)">
+<i class="fa-solid fa-football"></i>
+<span>Sports</span>
+</button>
+
+<button class="category-btn"
+onclick="selectCategory('technology',this)">
+<i class="fa-solid fa-microchip"></i>
+<span>Technology</span>
+</button>
+
+</div>
+
+<!-- SETTINGS -->
+
+<div class="settings">
+
+<div class="setting-box">
+
+<label>Questions</label>
+
+<select id="qCount">
+
+<option value="5">5 Questions</option>
+
+<option value="10">10 Questions</option>
+
+<option value="20">20 Questions</option>
+
+</select>
+
+</div>
+
+</div>
+
+<button class="start-btn"
+onclick="startQuiz()">
+
+<i class="fa-solid fa-play"></i>
+
+Start Quiz
+
+</button>
+
+</div>
+
+<!-- QUIZ SCREEN -->
+
+<div id="quiz-screen"
+class="card hidden">
+
+<div class="top-bar">
+
+<div id="progress">
+Question 1/5
+</div>
+
+<div class="timer-box">
+
+<i class="fa-regular fa-clock"></i>
+
+<span id="timer">15</span>s
+
+</div>
+
+</div>
+
+<!-- PROGRESS BAR -->
+
+<div class="progress-bar">
+
+<div id="progress-fill"></div>
+
+</div>
+
+<!-- QUESTION -->
+
+<div class="question-box">
+
+<h2 id="question"></h2>
+
+</div>
+
+<!-- ANSWERS -->
+
+<div id="answers"
+class="answers-container"></div>
+
+<!-- NAVIGATION BUTTONS -->
+
+<div class="nav-buttons">
+
+<button class="nav-btn"
+id="prev-btn"
+onclick="previousQuestion()">
+
+Previous
+
+</button>
+
+<button class="nav-btn"
+onclick="nextQuestion()">
+
+Next
+
+</button>
+
+</div>
+
+</div>
+
+<!-- RESULT SCREEN -->
+
+<div id="result-screen"
+class="card hidden">
+
+<div class="trophy">
+🏆
+</div>
+
+<h2>Quiz Completed!</h2>
+
+<p class="result-text">
+Your Final Score
+</p>
+
+<h1 id="score">0/5</h1>
+
+<div id="performance"></div>
+
+<button class="restart-btn"
+onclick="restart()">
+
+<i class="fa-solid fa-rotate-right"></i>
+
+Play Again
+
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
